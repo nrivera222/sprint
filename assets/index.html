@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Buscador de Recetas | Gourmet Go</title>
+
+    <!-- Bootstrap 5 CSS (CDN) -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+      crossorigin="anonymous"
+    />
+
+    <!-- CSS personalizado -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#">
+          <span class="brand-dot"></span>
+          <span class="fw-bold">Gourmet Go</span>
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#nav"
+          aria-controls="nav"
+          aria-expanded="false"
+          aria-label="Abrir menú"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div id="nav" class="collapse navbar-collapse">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item">
+              <a class="nav-link active" href="#inicio">Buscador</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#resultados">Recetas</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero + Buscador -->
+    <header id="inicio" class="hero-section py-5">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-12 col-lg-7">
+            <h1 class="display-5 fw-bold mb-2">Buscador de Recetas</h1>
+            <p class="lead text-secondary mb-4">
+              Encuentra ideas rápidas para cocinar. Busca por ingrediente, tipo de comida o antojo.
+            </p>
+
+            <!-- HU-01: Formulario con input + grillas Bootstrap -->
+            <form class="p-3 p-md-4 bg-white rounded-4 shadow-sm border" action="#" method="get">
+              <div class="row g-2 align-items-center">
+                <div class="col-12 col-md-9">
+                  <label for="q" class="form-label fw-semibold mb-1">¿Qué quieres cocinar hoy?</label>
+                  <input
+                    id="q"
+                    name="q"
+                    type="text"
+                    class="form-control form-control-lg"
+                    placeholder="Busca por ingrediente... (ej: pollo, tomate, pasta)"
+                    aria-label="Buscar recetas"
+                  />
+                </div>
+
+                <div class="col-12 col-md-3 d-grid">
+                  <label class="form-label fw-semibold mb-1 opacity-0 d-none d-md-block">Buscar</label>
+                  <button type="submit" class="btn btn-primary btn-lg">
+                    Buscar
+                  </button>
+                </div>
+
+                <div class="col-12">
+                  <small class="text-secondary">
+                    Prototipo visual (Sprint 1): aún no hay conexión a API.
+                  </small>
+                </div>
+              </div>
+            </form>
+          </div>
+
+          <div class="col-12 col-lg-5">
+            <div class="hero-card p-4 rounded-4 border bg-white shadow-sm">
+              <h2 class="h5 fw-bold mb-2">Sugerencias rápidas</h2>
+              <div class="d-flex flex-wrap gap-2">
+                <a class="btn btn-outline-secondary btn-sm" href="#">pollo</a>
+                <a class="btn btn-outline-secondary btn-sm" href="#">vegetariano</a>
+                <a class="btn btn-outline-secondary btn-sm" href="#">ensaladas</a>
+                <a class="btn btn-outline-secondary btn-sm" href="#">pasta</a>
+                <a class="btn btn-outline-secondary btn-sm" href="#">postres</a>
+              </div>
+
+              <hr class="my-3" />
+
+              <p class="mb-0 text-secondary">
+                Resultados de ejemplo para mostrar cómo se verán las recetas.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Resultados (HU-02) -->
+    <main id="resultados" class="py-5">
+      <div class="container">
+        <div class="d-flex align-items-end justify-content-between mb-3">
+          <div>
+            <h2 class="h3 fw-bold mb-1">Recetas populares</h2>
+            <p class="text-secondary mb-0">Ejemplos hard-codeados (Sprint 1).</p>
+          </div>
+
+          <span class="badge text-bg-light border">6 resultados</span>
+        </div>
+
+        <!-- HU-03: Grilla responsiva con Bootstrap -->
+        <div class="row g-4">
+          <!-- Card 1 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100 shadow-sm card-hover">
+              <img
+                src="./img/pasta-9450866_1920.jpg"
+                class="card-img-top"
+                alt="Pasta cremosa en plato"
+                loading="lazy"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Pasta Cremosa con Ajo</h5>
+                <p class="card-text text-secondary">
+                  Lista en 20 minutos. Perfecta para una cena rápida.
+                </p>
+                <div class="mt-auto d-grid">
+                  <a href="#" class="btn btn-primary">Ver receta</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100 shadow-sm card-hover">
+              <img
+                src="./img/saladmediterranea612x612.jpg"
+                class="card-img-top"
+                alt="Ensalada colorida con vegetales"
+                loading="lazy"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Ensalada Mediterránea</h5>
+                <p class="card-text text-secondary">
+                  Fresca, ligera y llena de sabor. Ideal para días calurosos.
+                </p>
+                <div class="mt-auto d-grid">
+                  <a href="#" class="btn btn-primary">Ver receta</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100 shadow-sm card-hover">
+              <img
+                src="./img/tortilla-3041938_1920.jpg"
+                class="card-img-top"
+                alt="Tacos servidos con limón"
+                loading="lazy"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Tacos de Pollo al Limón</h5>
+                <p class="card-text text-secondary">
+                  Jugosos y fáciles. Acompaña con salsa y cilantro.
+                </p>
+                <div class="mt-auto d-grid">
+                  <a href="#" class="btn btn-primary">Ver receta</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100 shadow-sm card-hover">
+              <img
+                src="./img/quinoa612x612.jpg"
+                class="card-img-top"
+                alt="Bowl saludable con quinoa y vegetales"
+                loading="lazy"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Bowl de Quinoa Power</h5>
+                <p class="card-text text-secondary">
+                  Alto en proteína, ideal para meal prep.
+                </p>
+                <div class="mt-auto d-grid">
+                  <a href="#" class="btn btn-primary">Ver receta</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100 shadow-sm card-hover">
+              <img
+                src="./img/mousse612x612.jpg"
+                class="card-img-top"
+                alt="Postre de chocolate"
+                loading="lazy"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Mousse de Chocolate</h5>
+                <p class="card-text text-secondary">
+                  Cremosa y elegante. Postre perfecto para compartir.
+                </p>
+                <div class="mt-auto d-grid">
+                  <a href="#" class="btn btn-primary">Ver receta</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="col-12 col-md-6 col-lg-4">
+            <article class="card h-100 shadow-sm card-hover">
+              <img
+                src="./img/burger612x612.jpg"
+                class="card-img-top"
+                alt="Hamburguesa gourmet"
+                loading="lazy"
+              />
+              <div class="card-body d-flex flex-column">
+                <h5 class="card-title">Hamburguesa Gourmet</h5>
+                <p class="card-text text-secondary">
+                  Pan tostado, carne jugosa y toppings a tu gusto.
+                </p>
+                <div class="mt-auto d-grid">
+                  <a href="#" class="btn btn-primary">Ver receta</a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="py-4 border-top bg-white">
+      <div class="container d-flex flex-column flex-md-row gap-2 align-items-md-center justify-content-between">
+        <small class="text-secondary">© <span id="year"></span> Gourmet Go — Prototipo Sprint 1</small>
+        <small class="text-secondary">Bootstrap 5 · HTML · CSS · JS</small>
+      </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS (CDN) -->
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"
+    ></script>
+
+    <!-- JS del proyecto -->
+    <script src="./app.js"></script>
+  </body>
+</html>

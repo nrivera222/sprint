@@ -1,0 +1,41 @@
+:root {
+  --gg-primary: #0d6efd; /* Bootstrap primary por defecto */
+  --gg-bg: #f6f8fb;
+}
+
+body {
+  background: var(--gg-bg);
+}
+
+.hero-section {
+  background: radial-gradient(1200px 500px at 20% 10%, #0d6efd1f, transparent 60%),
+              radial-gradient(900px 400px at 80% 0%, #1987541a, transparent 55%);
+}
+
+.brand-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: linear-gradient(135deg, var(--gg-primary), #20c997);
+  display: inline-block;
+}
+
+.hero-card {
+  backdrop-filter: blur(6px);
+}
+
+.card-img-top {
+  height: 190px;
+  object-fit: cover;
+}
+
+.card-hover {
+  transition: 
+  transform 180ms ease, 
+  box-shadow 180ms ease;
+}
+
+.card-hover:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 1rem 2rem #00000014 !important;
+}
